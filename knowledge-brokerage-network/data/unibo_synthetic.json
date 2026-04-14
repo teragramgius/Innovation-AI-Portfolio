@@ -1,0 +1,137 @@
+{
+  "departments": [
+    {
+      "id": "DISI",
+      "name": "Dept. of Computer Science and Engineering",
+      "faculty": "Engineering",
+      "declared_keywords": ["machine learning", "computer vision", "software engineering", "HCI", "distributed systems"],
+      "n_researchers": 87,
+      "n_publications_2023": 312,
+      "has_data_steward": true,
+      "has_tto_contact": true,
+      "spin_offs": 3,
+      "patents": 7,
+      "horizon_projects": ["TRUSTAI", "GDPRNLP"]
+    },
+    {
+      "id": "DIMES",
+      "name": "Dept. of Electrical, Electronic and Information Engineering",
+      "faculty": "Engineering",
+      "declared_keywords": ["IoT", "embedded systems", "signal processing", "robotics", "cybersecurity"],
+      "n_researchers": 64,
+      "n_publications_2023": 198,
+      "has_data_steward": false,
+      "has_tto_contact": true,
+      "spin_offs": 2,
+      "patents": 12,
+      "horizon_projects": ["CYBERSAFE"]
+    },
+    {
+      "id": "DSE",
+      "name": "Dept. of Statistical Sciences",
+      "faculty": "Sciences",
+      "declared_keywords": ["biostatistics", "data analysis", "econometrics", "survey methodology", "causal inference"],
+      "n_researchers": 43,
+      "n_publications_2023": 156,
+      "has_data_steward": true,
+      "has_tto_contact": false,
+      "spin_offs": 0,
+      "patents": 1,
+      "horizon_projects": []
+    },
+    {
+      "id": "DM",
+      "name": "Dept. of Management",
+      "faculty": "Economics",
+      "declared_keywords": ["innovation management", "knowledge management", "open science", "entrepreneurship", "policy design"],
+      "n_researchers": 58,
+      "n_publications_2023": 189,
+      "has_data_steward": true,
+      "has_tto_contact": true,
+      "spin_offs": 1,
+      "patents": 2,
+      "horizon_projects": ["INNOGOV", "KALEIDOS"]
+    },
+    {
+      "id": "DISTAL",
+      "name": "Dept. of Agricultural and Food Sciences",
+      "faculty": "Agriculture",
+      "declared_keywords": ["precision agriculture", "food systems", "sustainability", "remote sensing", "agri-data"],
+      "n_researchers": 72,
+      "n_publications_2023": 234,
+      "has_data_steward": false,
+      "has_tto_contact": false,
+      "spin_offs": 1,
+      "patents": 4,
+      "horizon_projects": []
+    },
+    {
+      "id": "FILCOM",
+      "name": "Dept. of Philosophy and Communication",
+      "faculty": "Humanities",
+      "declared_keywords": ["AI ethics", "digital humanities", "media studies", "knowledge organization", "information science"],
+      "n_researchers": 51,
+      "n_publications_2023": 142,
+      "has_data_steward": false,
+      "has_tto_contact": false,
+      "spin_offs": 0,
+      "patents": 0,
+      "horizon_projects": ["PERCEIVE"]
+    },
+    {
+      "id": "DIRI",
+      "name": "Dept. of Industrial Engineering",
+      "faculty": "Engineering",
+      "declared_keywords": ["supply chain", "operations research", "digital twin", "manufacturing AI", "lean innovation"],
+      "n_researchers": 69,
+      "n_publications_2023": 221,
+      "has_data_steward": false,
+      "has_tto_contact": true,
+      "spin_offs": 4,
+      "patents": 9,
+      "horizon_projects": []
+    },
+    {
+      "id": "DSPS",
+      "name": "Dept. of Political and Social Sciences",
+      "faculty": "Political Science",
+      "declared_keywords": ["governance", "public policy", "digital democracy", "EU policy", "stakeholder analysis"],
+      "n_researchers": 38,
+      "n_publications_2023": 98,
+      "has_data_steward": false,
+      "has_tto_contact": false,
+      "spin_offs": 0,
+      "patents": 0,
+      "horizon_projects": ["PERCEIVE"]
+    }
+  ],
+  "researchers": [
+    {"id": "R001", "dept": "DISI", "name": "Prof. A. Ferretti", "expertise": ["NLP", "text mining", "knowledge graphs"], "collaborates_with": ["DM", "FILCOM"]},
+    {"id": "R002", "dept": "DISI", "name": "Prof. B. Ricci", "expertise": ["recommender systems", "machine learning", "AI governance"], "collaborates_with": ["DM"]},
+    {"id": "R003", "dept": "DM", "name": "Prof. C. Sabetti", "expertise": ["open science", "knowledge valorisation", "innovation ecosystems"], "collaborates_with": ["DISI", "DSPS"]},
+    {"id": "R004", "dept": "DM", "name": "Dr. D. Rossi", "expertise": ["data stewardship", "research data management", "FAIR data"], "collaborates_with": ["DSE", "DISI"]},
+    {"id": "R005", "dept": "FILCOM", "name": "Prof. E. Landi", "expertise": ["AI ethics", "digital humanities", "ontologies"], "collaborates_with": ["DISI", "DM"]},
+    {"id": "R006", "dept": "DIMES", "name": "Prof. F. Casini", "expertise": ["cybersecurity", "IoT security", "NIS2 compliance"], "collaborates_with": ["DISI"]},
+    {"id": "R007", "dept": "DSE", "name": "Prof. G. Manzini", "expertise": ["causal inference", "impact evaluation", "policy analysis"], "collaborates_with": ["DSPS", "DM"]},
+    {"id": "R008", "dept": "DISTAL", "name": "Prof. H. Bertoni", "expertise": ["precision agriculture", "remote sensing", "ML for agriculture"], "collaborates_with": []},
+    {"id": "R009", "dept": "DIRI", "name": "Prof. I. Greco", "expertise": ["digital twin", "manufacturing AI", "supply chain optimization"], "collaborates_with": ["DISI"]},
+    {"id": "R010", "dept": "DSPS", "name": "Prof. L. Pieri", "expertise": ["EU policy", "governance", "digital democracy"], "collaborates_with": ["DM", "FILCOM"]}
+  ],
+  "knowledge_flows": [
+    {"from": "DISI", "to": "DM", "type": "joint_project", "strength": 3},
+    {"from": "DM", "to": "DSPS", "type": "joint_project", "strength": 2},
+    {"from": "DISI", "to": "FILCOM", "type": "informal", "strength": 1},
+    {"from": "DM", "to": "DSE", "type": "data_sharing", "strength": 2},
+    {"from": "DIMES", "to": "DISI", "type": "joint_project", "strength": 2},
+    {"from": "FILCOM", "to": "DSPS", "type": "joint_project", "strength": 2},
+    {"from": "DISI", "to": "DIRI", "type": "informal", "strength": 1},
+    {"from": "DM", "to": "FILCOM", "type": "joint_project", "strength": 1}
+  ],
+  "structural_holes": [
+    {"depts": ["DISTAL", "DISI"], "missed_opportunity": "ML for precision agriculture — no connection despite complementary expertise"},
+    {"depts": ["DSE", "DISI"], "missed_opportunity": "Statistical ML — DSE has econometrics + causal inference, DISI has ML infra, no formal bridge"},
+    {"depts": ["DIRI", "DM"], "missed_opportunity": "Innovation management meets industrial AI — no knowledge flow despite Horizon-relevant intersection"},
+    {"depts": ["DISTAL", "DM"], "missed_opportunity": "Agri-food innovation + open science — DISTAL has zero Horizon projects, DM has KALEIDOS framework"},
+    {"depts": ["DIMES", "DSPS"], "missed_opportunity": "Cybersecurity governance — NIS2 technical expertise (DIMES) + policy framing (DSPS) never combined"}
+  ]
+}

@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+networkx>=3.1
+ipykernel>=6.0
+# Optional — for production semantic search:
+# google-generativeai>=0.5     # Gemini text-embedding-004 (free tier)
+# sentence-transformers>=2.2   # local embeddings alternative
+# bertopic>=0.15               # topic modelling for 02_nlp_research_profiling

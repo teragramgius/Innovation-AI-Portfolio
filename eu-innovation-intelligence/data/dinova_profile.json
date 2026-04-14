@@ -1,0 +1,53 @@
+{
+  "name": "Dinova (Maggioli Group)",
+  "type": "PRC",
+  "country": "IT",
+  "city": "Bologna",
+  "website": "https://www.maggioli.it/dinova",
+  "description": "Dinova is Maggioli Group's innovation hub, operating at the intersection of AI, digital transformation, cybersecurity, and public sector modernisation. Partner of Google Cloud. Developer of Interacta (digital workplace platform for enterprise and PA).",
+  "core_domains": [
+    "ai_governance",
+    "digital_transformation",
+    "cybersecurity",
+    "public_sector",
+    "workplace",
+    "compliance"
+  ],
+  "technologies": [
+    "Generative AI",
+    "LLMs",
+    "NLP",
+    "Computer Vision",
+    "Google Cloud / Gemini",
+    "Interacta platform",
+    "Power BI",
+    "Microsoft Azure"
+  ],
+  "eu_experience": {
+    "has_participated": true,
+    "roles": ["coordinator", "partner"],
+    "programmes": ["Horizon Europe", "Digital Europe"],
+    "known_projects": ["SMARTPA", "CYBERSAFE"]
+  },
+  "consortium_assets": {
+    "strengths": [
+      "PA digitisation track record",
+      "Google partnership",
+      "Proprietary workplace platform (Interacta)",
+      "Cybersecurity / NIS2 expertise",
+      "Strong network in Italian public sector"
+    ],
+    "gaps": [
+      "Academic research partner (HES) — needed for most Horizon calls",
+      "Non-Italian EU partner (min 3 countries requirement)",
+      "Civil society / NGO representation",
+      "Formal CERT or national cybersecurity authority link"
+    ]
+  },
+  "target_calls": [
+    "HORIZON-CL4-2025-HUMAN-01-04",
+    "HORIZON-CL3-2025-CS-01-03",
+    "HORIZON-CL4-2025-DATA-01-02",
+    "DIGITAL-2025-DEPLOY-AI-01"
+  ]
+}

@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+networkx>=3.1
+ipykernel>=6.0
+# Optional — for production API connections:
+# requests>=2.31
+# sentence-transformers>=2.2   # semantic matching upgrade
+# google-generativeai>=0.5     # Gemini embeddings (free tier)
+# streamlit>=1.30              # for app.py dashboard

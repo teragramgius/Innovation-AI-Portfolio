@@ -1,0 +1,97 @@
+[
+  {
+    "id": "HORIZON-CL4-2025-HUMAN-01-04",
+    "title": "AI Governance and Accountability Frameworks for High-Risk Applications",
+    "programme": "Horizon Europe",
+    "pillar": "Cluster 4 — Digital, Industry and Space",
+    "deadline": "2025-09-17",
+    "budget_per_project": "3-5M EUR",
+    "trl_expected": "4-6",
+    "consortium_requirements": {
+      "min_partners": 3,
+      "min_countries": 3,
+      "required_types": ["REC", "PRC"],
+      "preferred": ["public body", "SME", "civil society"]
+    },
+    "topics": ["AI Act compliance", "high-risk AI", "accountability", "audit frameworks"],
+    "fit_domains": ["ai_governance", "compliance", "public_sector"],
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2025-human-01-04",
+    "status": "OPEN"
+  },
+  {
+    "id": "HORIZON-CL3-2025-CS-01-03",
+    "title": "Cybersecurity Threat Intelligence Sharing Across Critical Sectors",
+    "programme": "Horizon Europe",
+    "pillar": "Cluster 3 — Civil Security for Society",
+    "deadline": "2025-11-20",
+    "budget_per_project": "4-6M EUR",
+    "trl_expected": "5-7",
+    "consortium_requirements": {
+      "min_partners": 5,
+      "min_countries": 4,
+      "required_types": ["PRC", "PUB"],
+      "preferred": ["CERT", "national authority", "telecom operator"]
+    },
+    "topics": ["threat intelligence", "NIS2", "information sharing", "ISAC", "cross-sector"],
+    "fit_domains": ["cybersecurity", "compliance", "digital_infrastructure"],
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl3-2025-cs-01-03",
+    "status": "OPEN"
+  },
+  {
+    "id": "HORIZON-CL4-2025-DATA-01-02",
+    "title": "Data Governance Models for AI-Driven Public Service Innovation",
+    "programme": "Horizon Europe",
+    "pillar": "Cluster 4 — Digital, Industry and Space",
+    "deadline": "2025-10-08",
+    "budget_per_project": "2-4M EUR",
+    "trl_expected": "3-5",
+    "consortium_requirements": {
+      "min_partners": 3,
+      "min_countries": 3,
+      "required_types": ["HES", "PRC"],
+      "preferred": ["municipality", "regional authority", "digital agency"]
+    },
+    "topics": ["data governance", "AI public services", "interoperability", "data spaces"],
+    "fit_domains": ["digital_transformation", "public_sector", "ai_governance"],
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2025-data-01-02",
+    "status": "OPEN"
+  },
+  {
+    "id": "DIGITAL-2025-DEPLOY-AI-01",
+    "title": "Deployment of AI Solutions in Public Administration — Digital Europe Programme",
+    "programme": "Digital Europe",
+    "pillar": "AI and Data",
+    "deadline": "2025-12-15",
+    "budget_per_project": "1-3M EUR",
+    "trl_expected": "7-9",
+    "consortium_requirements": {
+      "min_partners": 2,
+      "min_countries": 2,
+      "required_types": ["PUB", "PRC"],
+      "preferred": ["national/regional authority", "tech SME"]
+    },
+    "topics": ["AI deployment", "public administration", "digital services", "interoperability"],
+    "fit_domains": ["digital_transformation", "ai_governance", "public_sector"],
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-2025-deploy-ai-01",
+    "status": "OPEN"
+  },
+  {
+    "id": "HORIZON-WIDERA-2025-TALENTS-01",
+    "title": "Innovation Ecosystems and Technology Transfer Excellence Hubs",
+    "programme": "Horizon Europe — Widening",
+    "pillar": "Widening Participation and Strengthening ERA",
+    "deadline": "2025-08-28",
+    "budget_per_project": "1.5-2.5M EUR",
+    "trl_expected": "1-4",
+    "consortium_requirements": {
+      "min_partners": 4,
+      "min_countries": 3,
+      "required_types": ["HES", "OTH"],
+      "preferred": ["cluster", "innovation agency", "incubator"]
+    },
+    "topics": ["innovation ecosystems", "technology transfer", "knowledge valorisation", "open science"],
+    "fit_domains": ["innovation_governance", "open_science", "regional_development"],
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2025-talents-01",
+    "status": "OPEN"
+  }
+]
